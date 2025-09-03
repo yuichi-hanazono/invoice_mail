@@ -1,6 +1,7 @@
 (function() {
   'use strict';
-
+//test
+  
   // 一覧画面に「URL文字化」ボタンを追加し、クリックでURLリンク（リッチ）を書き込む
   kintone.events.on('app.record.index.show', function() {
     if (document.getElementById('url-stringify-button')) return;
@@ -83,3 +84,4 @@
     kintone.app.getHeaderMenuSpaceElement().appendChild(btn);
   });
 })();
+
